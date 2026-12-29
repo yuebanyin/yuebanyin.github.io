@@ -17,7 +17,7 @@ export function NotesSection() {
         description="从公开工程笔记与已脱敏工作复盘中，挑出可以复用的判断。每条都标明材料性质，并链接回原文。"
       />
       <div className="notes-feature">
-        <div className="note-story" aria-live="polite">
+        <div className="note-story" id="selected-note" aria-live="polite">
           <AnimatePresence mode="wait">
             <motion.article
               className="note-story-content"
@@ -59,7 +59,7 @@ export function NotesSection() {
             </motion.article>
           </AnimatePresence>
         </div>
-        <div className="note-picker" aria-label="精选笔记">
+        <div className="note-picker" role="group" aria-label="精选笔记">
           <p className="eyebrow">SELECT A NOTE</p>
           {notes.map((note, index) => (
             <button
@@ -67,6 +67,7 @@ export function NotesSection() {
               type="button"
               key={note.id}
               aria-pressed={index === selectedIndex}
+              aria-controls="selected-note"
               onClick={() => setSelectedIndex(index)}
             >
               <span className="note-picker-index">0{index + 1}</span>

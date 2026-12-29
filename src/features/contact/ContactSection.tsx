@@ -1,4 +1,4 @@
-import { ArrowUpRight, Copy, Github, Mail } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, Github, Mail } from 'lucide-react'
 import { Button, LinkButton } from '@/components/ui/Button'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { siteConfig } from '@/data/site.config'
@@ -21,14 +21,17 @@ export function ContactSection() {
           <Button
             variant="primary"
             type="button"
+            aria-label={
+              state === 'copied'
+                ? '邮箱已复制'
+                : state === 'error'
+                  ? '复制邮箱失败'
+                  : `复制邮箱：${siteConfig.email}`
+            }
             onClick={() => void copy(siteConfig.email)}
           >
-            {state === 'copied'
-              ? '邮箱已复制'
-              : state === 'error'
-                ? '复制失败，请稍后重试'
-                : '复制邮箱'}
-            {state === 'error' ? <Mail size={15} /> : <Copy size={15} />}
+            {siteConfig.email}
+            {state === 'copied' ? <Check size={15} /> : <Copy size={15} />}
           </Button>
         ) : (
           <span className="email-placeholder">

@@ -60,7 +60,7 @@ export const siteConfig = {
   } satisfies LocalizedText,
   yearsExperience: '6+',
   github: 'https://github.com/yuebanyin',
-  email: '',
+  email: 'y370900736@163.com',
 } as const
 
 export const socialLinks: SocialLink[] = [
