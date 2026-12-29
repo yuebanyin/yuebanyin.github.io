@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import type { PointerEvent } from 'react'
 import { ArrowDown, ArrowUpRight, Sparkles } from 'lucide-react'
 import { LinkButton } from '@/components/ui/Button'
 import { Badge } from '@/components/ui/Badge'
@@ -6,6 +7,22 @@ import { siteConfig } from '@/data/site.config'
 import { text } from '@/lib/localization'
 
 export function Hero() {
+  function handleOrbitPointerMove(event: PointerEvent<HTMLDivElement>) {
+    if (event.pointerType === 'touch') return
+
+    const bounds = event.currentTarget.getBoundingClientRect()
+    const offsetX = (event.clientX - bounds.left) / bounds.width - 0.5
+    const offsetY = (event.clientY - bounds.top) / bounds.height - 0.5
+
+    event.currentTarget.style.setProperty('--pointer-x', `${offsetX * 12}px`)
+    event.currentTarget.style.setProperty('--pointer-y', `${offsetY * 12}px`)
+  }
+
+  function handleOrbitPointerLeave(event: PointerEvent<HTMLDivElement>) {
+    event.currentTarget.style.setProperty('--pointer-x', '0px')
+    event.currentTarget.style.setProperty('--pointer-y', '0px')
+  }
+
   return (
     <section className="hero page-width" aria-labelledby="hero-title">
       <motion.div
@@ -33,7 +50,7 @@ export function Hero() {
         </p>
         <div className="hero-actions">
           <LinkButton href="#projects" variant="primary">
-            看看我在做什么 <ArrowDown size={15} aria-hidden="true" />
+            查看精选项目 <ArrowDown size={15} aria-hidden="true" />
           </LinkButton>
           <LinkButton
             href={siteConfig.github}
@@ -52,7 +69,12 @@ export function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.18, duration: 0.7 }}
       >
-        <div className="orbit-mark" aria-hidden="true">
+        <div
+          className="orbit-mark"
+          aria-hidden="true"
+          onPointerMove={handleOrbitPointerMove}
+          onPointerLeave={handleOrbitPointerLeave}
+        >
           <div className="orbit orbit--one" />
           <div className="orbit orbit--two" />
           <div className="orbit-core">

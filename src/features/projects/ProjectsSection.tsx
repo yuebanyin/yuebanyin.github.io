@@ -16,8 +16,8 @@ export function ProjectsSection() {
     <section className="section page-width" id="projects">
       <SectionHeader
         eyebrow="02 — SELECTED WORK"
-        title="正在探索的方向"
-        description="一些把想法落到代码里的尝试。点击卡片，了解更多。"
+        title="自己动手验证想法"
+        description="两个个人项目，分别探索流式对话体验与可复核的模型评测。"
       />
       <div className="project-grid">
         {projects.map((project, index) => (

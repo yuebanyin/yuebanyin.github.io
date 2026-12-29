@@ -2,27 +2,30 @@ import type { Capability } from './types'
 
 export const capabilities: Capability[] = [
   {
-    title: { 'zh-CN': '软件工程', en: 'Software engineering' },
+    title: { 'zh-CN': '工程实现与产品交付', en: 'Engineering & delivery' },
     description: {
-      'zh-CN': '从清晰的前端架构出发，把复杂需求拆成可靠、易维护的产品体验。',
-      en: 'Turning complex requirements into reliable, maintainable product experiences.',
+      'zh-CN':
+        '6 年软件研发，以 React / TypeScript 为主线；参与企业级 AI 助手从 0 到 1 全栈交付与国际化产品性能优化。',
+      en: 'Six years in software engineering, primarily with React and TypeScript; contributed to 0-to-1 delivery of an enterprise AI assistant and performance work on international products.',
     },
-    tags: ['Frontend', 'TypeScript', 'Architecture'],
+    tags: ['React', 'TypeScript', 'Product delivery'],
   },
   {
-    title: { 'zh-CN': 'AI 工作流', en: 'AI workflows' },
+    title: { 'zh-CN': 'AI Agent 评测工程', en: 'AI agent evaluation' },
     description: {
-      'zh-CN': '关注 AI 能力如何进入真实工作流，并用可验证的方式改善交付。',
-      en: 'Bringing AI into real workflows and measuring its impact on delivery.',
+      'zh-CN':
+        '参与 Terminal-Bench 2 Build 与 Sanity Check Pipeline、多模型横评和 Case 扩展；关注用例可执行、结果可验证。',
+      en: 'Contributed to Terminal-Bench 2 build and sanity-check pipelines, multi-model evaluation, and case extensions, with a focus on executable cases and verifiable results.',
     },
-    tags: ['LLM', 'Agents', 'Evaluation'],
+    tags: ['Benchmarks', 'Case analysis', 'Quality gates'],
   },
   {
-    title: { 'zh-CN': '产品协作', en: 'Product collaboration' },
+    title: { 'zh-CN': '技术转译与协作', en: 'Technical translation' },
     description: {
-      'zh-CN': '在产品、设计与工程之间对齐问题，让方案自然落到可用的细节。',
-      en: 'Aligning product, design, and engineering around useful details.',
+      'zh-CN':
+        '把复杂需求梳理成用户任务、边界条件和验收点；以工程实现为底座，持续探索 AI 产品与技术内容。',
+      en: 'Translate complex needs into user tasks, constraints, and acceptance criteria, extending an engineering foundation into AI product work and technical communication.',
     },
-    tags: ['Delivery', 'Product thinking', 'Teamwork'],
+    tags: ['Task design', 'Acceptance', 'Documentation'],
   },
 ]

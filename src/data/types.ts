@@ -33,9 +33,11 @@ export interface Note {
   id: string
   title: LocalizedText
   topic: LocalizedText
-  summary: LocalizedText
-  date?: string
-  href?: string
+  excerpt: LocalizedText
+  materialType: LocalizedText
+  sourceLabel: LocalizedText
+  sourceUrl: string
+  diagramSteps: LocalizedText[]
 }
 
 export interface SocialLink {

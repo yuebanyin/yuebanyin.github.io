@@ -59,13 +59,29 @@ export function BentoSection() {
           </div>
           <p>软件研发与前端工程经验</p>
           <div className="card-rule" />
-          <p className="muted-copy">持续学习，保持好奇，也重视把事情做好。</p>
+          <div className="impact-list">
+            <p>
+              <strong>−42%</strong>
+              <span>构建体积 · 如意游戏平台</span>
+            </p>
+            <p>
+              <strong>−2s</strong>
+              <span>首屏加载 · 如意游戏平台</span>
+            </p>
+            <p>
+              <strong>−30%</strong>
+              <span>首页渲染 · Expedia Hotels.com</span>
+            </p>
+          </div>
         </SpotlightCard>
         <SpotlightCard className="bento-card bento-card--principle">
-          <span className="mono-label">A WORKING PRINCIPLE</span>
-          <blockquote>{text(siteConfig.profile.principle)}</blockquote>
+          <span className="mono-label">AI AGENT EVALUATION</span>
+          <blockquote>Build + Sanity Check</blockquote>
+          <p className="evaluation-copy">
+            参与 Terminal-Bench 2 评测工程，以构建与执行双重门禁检查用例质量。
+          </p>
           <a href="#projects" className="subtle-link">
-            从正在做的项目开始 <ArrowUpRight size={14} />
+            查看个人项目 <ArrowUpRight size={14} />
           </a>
         </SpotlightCard>
       </div>
