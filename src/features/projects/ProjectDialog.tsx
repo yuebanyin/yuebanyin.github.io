@@ -27,6 +27,10 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
       ref={dialogRef}
       aria-labelledby="project-dialog-title"
       onClose={onClose}
+      onCancel={(event) => {
+        event.preventDefault()
+        onClose()
+      }}
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}

@@ -3,6 +3,7 @@ import { Button, LinkButton } from '@/components/ui/Button'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { siteConfig } from '@/data/site.config'
 import { useCopyToClipboard } from '@/hooks/useCopyToClipboard'
+import { text } from '@/lib/localization'
 
 export function ContactSection() {
   const { state, copy } = useCopyToClipboard()

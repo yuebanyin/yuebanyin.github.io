@@ -6,13 +6,12 @@ export const projects: Project[] = [
     name: 'StreamChat',
     category: { 'zh-CN': 'AI · 开源项目', en: 'AI · Open source' },
     description: {
-      'zh-CN': '围绕对话式 AI 体验展开的个人项目。',
-      en: 'A personal project exploring conversational AI experiences.',
+      'zh-CN': '面向开发者的 AI 聊天工作台，支持流式响应与丰富 Markdown。',
+      en: 'A developer-first AI chat workspace with streaming and rich Markdown.',
     },
     context: {
-      'zh-CN':
-        '从真实使用场景出发，持续整理对话交互与 AI 能力结合时的工程问题。',
-      en: 'Exploring engineering questions at the intersection of conversation UX and AI.',
+      'zh-CN': '把流式对话与 Markdown 内容呈现在同一个面向开发者的工作台中。',
+      en: 'Combines streaming conversations and rich Markdown in a developer workspace.',
     },
     role: {
       'zh-CN': '个人项目 · 方案与实现',
@@ -20,15 +19,15 @@ export const projects: Project[] = [
     },
     highlights: [
       {
-        'zh-CN': '围绕可交互的对话体验组织功能与工程实现。',
-        en: 'Organizes implementation around an interactive conversation experience.',
+        'zh-CN': '对话内容以流式方式呈现，保留实时交互感。',
+        en: 'Presents responses as they stream for a more immediate interaction.',
       },
       {
-        'zh-CN': '项目细节持续演进，以仓库内容为准。',
-        en: 'The project is evolving; see the repository for current details.',
+        'zh-CN': '支持丰富 Markdown 展示，适合阅读结构化回答。',
+        en: 'Renders rich Markdown for structured, readable answers.',
       },
     ],
-    stack: ['AI', 'TypeScript'],
+    stack: ['AI chat', 'Streaming', 'Markdown'],
     href: 'https://github.com/yuebanyin/stream-chat-agent',
     status: { 'zh-CN': '持续探索', en: 'Exploring' },
   },
@@ -37,12 +36,14 @@ export const projects: Project[] = [
     name: 'evallens',
     category: { 'zh-CN': 'AI · 工程工具', en: 'AI · Engineering tool' },
     description: {
-      'zh-CN': '聚焦 AI 应用评估与观察的工程实践。',
-      en: 'An engineering experiment focused on evaluating AI applications.',
+      'zh-CN':
+        '本地运行的 LLM benchmark playground，用自己的任务比较与审视模型表现。',
+      en: 'A local-first LLM benchmark playground for comparing behavior on your own tasks.',
     },
     context: {
-      'zh-CN': '让 AI 应用的表现更容易被检查与讨论，记录从实验到工程化的思考。',
-      en: 'Making AI application behavior easier to inspect and discuss.',
+      'zh-CN':
+        '无需机器学习背景，也能在自己的任务上运行、比较和审计 LLM 表现。',
+      en: 'Lets people run, compare, and audit LLM behavior without an ML background.',
     },
     role: {
       'zh-CN': '个人项目 · 方案与实现',
@@ -50,15 +51,15 @@ export const projects: Project[] = [
     },
     highlights: [
       {
-        'zh-CN': '尝试把评估过程组织成更清晰、可复用的工作流。',
-        en: 'Explores a clearer, reusable workflow for evaluation.',
+        'zh-CN': '围绕自定义任务运行 benchmark，比较不同模型的表现。',
+        en: 'Runs benchmarks against custom tasks to compare model behavior.',
       },
       {
-        'zh-CN': '具体能力与用法请查看项目仓库。',
-        en: 'See the repository for current capabilities and usage.',
+        'zh-CN': '本地优先设计，强调对评估过程的检查与审视。',
+        en: 'Local-first by design, with an emphasis on inspecting results.',
       },
     ],
-    stack: ['AI evaluation', 'Engineering'],
+    stack: ['Local-first', 'LLM evaluation', 'Benchmarks'],
     href: 'https://github.com/yuebanyin/evallens',
     status: { 'zh-CN': '持续探索', en: 'Exploring' },
   },
